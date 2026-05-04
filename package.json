@@ -1,0 +1,31 @@
+{
+  "name": "yt-trend-agent",
+  "version": "1.0.0",
+  "description": "Agentic workflow: scrape top 5 trending YouTube videos → AI summary with pros/cons → post to LinkedIn & Twitter/X",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "run:once": "tsx src/index.ts --once",
+    "run:cron": "tsx src/index.ts --cron",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0",
+    "cron": "^3.1.7",
+    "dotenv": "^16.4.5",
+    "oauth-1.0a": "^2.2.6",
+    "zod": "^3.23.8",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/cron": "^2.4.0",
+    "tsx": "^4.15.7",
+    "typescript": "^5.4.5"
+  }
+}
